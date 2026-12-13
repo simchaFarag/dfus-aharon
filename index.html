@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>דפוס אהרון | הדפסות איכותיות במחירים משתלמים</title>
+  <meta name="description" content="דפוס אהרון - כרטיסי ביקור, פליירים, רולאפים, באנרים, מדבקות, חוברות ועוד. איכות, מחיר ושירות.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#1a3a8f">
+
+  <!-- תצוגה כשמשתפים קישור (וואטסאפ, פייסבוק). אחרי שיהיה דומיין: להוסיף og:url ו-og:image עם כתובת מלאה -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:site_name" content="דפוס אהרון">
+  <meta property="og:title" content="דפוס אהרון | הדפסות איכותיות במחירים משתלמים">
+  <meta property="og:description" content="כרטיסי ביקור, פליירים, רולאפים, באנרים, מדבקות, חוברות ועוד. איכות, מחיר ושירות. הרב כהנמן 136, בני ברק.">
+
+  <!-- פרטי העסק לגוגל (חיפוש מקומי ומפות) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "דפוס אהרון",
+    "description": "בית דפוס מקצועי לעסקים ולפרטיים: כרטיסי ביקור, פליירים, רולאפים, שלטים, מדבקות וחוברות.",
+    "telephone": "+972-52-765-0094",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "הרב כהנמן 136",
+      "addressLocality": "בני ברק",
+      "addressCountry": "IL"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "09:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "13:00" }
+    ],
+    "priceRange": "₪₪"
+  }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- תוסף נגישות (privacy13) -->
+  <link rel="stylesheet" referrerpolicy="origin" href="https://cdn.privacy13.co.il/load-styles.css?AppID=0450e290433f086bb7ad800aa45d46c4&WebID=50629&BuildID=b537c701dce9659eb6fe9b2f5eb42b78">
+  <script src="https://cdn.privacy13.co.il/load-scripts.js?AppID=0450e290433f086bb7ad800aa45d46c4&WebID=50629&BuildID=b537c701dce9659eb6fe9b2f5eb42b78" referrerpolicy="origin" defer></script>
+</head>
+<body>
+
+  <a href="#" class="skip-link" id="skipLink">דילוג לתוכן הראשי</a>
+
+  <!-- פס עליון -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>🕘 א׳–ה׳ 9:00–18:00 · ו׳ 8:00–13:00</span>
+      <span class="topbar-links">
+        <a href="tel:0527650094">📞 052-765-0094</a>
+        <a href="https://wa.me/972527650094" target="_blank" rel="noopener">💬 וואטסאפ</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- כותרת -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">א</span>
+        <span class="logo-text">דפוס <strong>אהרון</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="תפריט ראשי">
+        <a href="#categories">מוצרים</a>
+        <a href="#bestsellers">הנמכרים ביותר</a>
+        <a href="#why">למה אנחנו</a>
+        <a href="#reviews">לקוחות ממליצים</a>
+        <a href="#faq">שאלות נפוצות</a>
+        <a href="#contact">צור קשר</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/972527650094" class="btn btn-wa btn-sm" target="_blank" rel="noopener">הזמנה בוואטסאפ</a>
+        <button class="cart-btn" id="cartBtn" aria-label="סל קניות">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="תפריט" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- תפריט קטגוריות -->
+    <div class="catbar">
+      <div class="container catbar-inner" id="catbar"></div>
+    </div>
+  </header>
+
+  <main id="viewHome" tabindex="-1">
+
+  <!-- גיבור -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="hero-badge">בית דפוס מקצועי</span>
+        <h1>איכות. מחיר. <span class="accent">שירות.</span></h1>
+        <p>כרטיסי ביקור, פליירים, רולאפים, שלטים, מדבקות וכל מה שהעסק שלך צריך כדי לבלוט, בהדפסה מקצועית ובזמני אספקה מהירים.</p>
+        <div class="hero-cta">
+          <a href="#categories" class="btn btn-primary">לכל המוצרים</a>
+          <a href="#contact" class="btn btn-outline">לקבלת הצעת מחיר</a>
+        </div>
+        <ul class="hero-points">
+          <li>✓ גרפיקה מקצועית</li>
+          <li>✓ אספקה מהירה</li>
+          <li>✓ מחירים הוגנים</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <!-- להחליף בתמונה: <img src="images/hero.jpg" alt=""> -->
+        <div class="cmyk">
+          <span class="c"></span><span class="m"></span><span class="y"></span><span class="k"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- קטגוריות מובילות -->
+  <section class="featured">
+    <div class="container featured-grid">
+      <a href="#/cat/rollups" class="feature-tile ft-1">
+        <div class="ft-content"><h3>רולאפים ומערכות תצוגה</h3><span>לצפייה ›</span></div>
+      </a>
+      <a href="#/cat/flyers" class="feature-tile ft-2">
+        <div class="ft-content"><h3>פליירים</h3><span>לצפייה ›</span></div>
+      </a>
+      <a href="#/cat/cards" class="feature-tile ft-3">
+        <div class="ft-content"><h3>כרטיסי ביקור</h3><span>לצפייה ›</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- כל הקטגוריות -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-head">
+        <h2>המוצרים שלנו</h2>
+        <p>כל פתרונות הדפוס לעסק ולבית, במקום אחד</p>
+      </div>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </section>
+
+  <!-- הנמכרים ביותר -->
+  <section class="section section-alt" id="bestsellers">
+    <div class="container">
+      <div class="section-head">
+        <h2>הנמכרים ביותר</h2>
+        <p>המוצרים שהלקוחות שלנו הכי אוהבים</p>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- למה אנחנו -->
+  <section class="section" id="why">
+    <div class="container">
+      <div class="section-head">
+        <h2>למה לבחור בדפוס אהרון?</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card"><div class="why-icon">🏆</div><h3>איכות הדפסה גבוהה</h3><p>מכונות מתקדמות וחומרים איכותיים לתוצאה מושלמת בכל הזמנה.</p></div>
+        <div class="why-card"><div class="why-icon">💰</div><h3>מחירים משתלמים</h3><p>מחירים הוגנים ושקופים, בלי הפתעות, עם הנחות לכמויות.</p></div>
+        <div class="why-card"><div class="why-icon">⚡</div><h3>אספקה מהירה</h3><p>רוב העבודות מוכנות תוך ימי עבודה ספורים, ויש גם שירות אקספרס.</p></div>
+        <div class="why-card"><div class="why-icon">🎨</div><h3>עיצוב גרפי</h3><p>אין לך קובץ מוכן? הגרפיקאים שלנו יעצבו בשבילך.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- איך זה עובד -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-head">
+        <h2>איך מזמינים?</h2>
+        <p>שלושה צעדים פשוטים ואתם מסודרים</p>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="step-num">1</span><h3>בוחרים מוצר</h3><p>בוחרים מהקטלוג או פונים אלינו עם בקשה מיוחדת.</p></div>
+        <div class="step"><span class="step-num">2</span><h3>שולחים קובץ או מבקשים עיצוב</h3><p>שולחים קובץ מוכן, או שאנחנו מעצבים בשבילכם.</p></div>
+        <div class="step"><span class="step-num">3</span><h3>מקבלים הביתה</h3><p>אחרי אישור הגרפיקה אנחנו מדפיסים, ואתם אוספים או מקבלים במשלוח.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- המלצות -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <h2>לקוחות ממליצים</h2>
+      </div>
+      <div class="reviews-grid" id="reviewsGrid"></div>
+    </div>
+  </section>
+
+  <!-- שאלות נפוצות -->
+  <section class="section section-alt" id="faq">
+    <div class="container container-narrow">
+      <div class="section-head">
+        <h2>שאלות נפוצות</h2>
+      </div>
+      <div class="faq" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- צור קשר -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2>רוצים הצעת מחיר?</h2>
+        <p>השאירו פרטים ונחזור אליכם בהקדם, או דברו איתנו ישירות.</p>
+        <ul class="contact-list">
+          <li><span>📞</span><a href="tel:0527650094">052-765-0094</a></li>
+          <li><span>💬</span><a href="https://wa.me/972527650094" target="_blank" rel="noopener">וואטסאפ: 052-765-0094</a></li>
+          <li><span>✉️</span><a href="mailto:info@example.co.il">info@example.co.il</a></li>
+          <li><span>📍</span>הרב כהנמן 136, בני ברק</li>
+          <li><span>🕘</span>א׳–ה׳ 9:00–18:00 · ו׳ 8:00–13:00</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="שם מלא" required>
+          <input type="tel" name="phone" placeholder="טלפון" required>
+        </div>
+        <select name="product">
+          <option value="">באיזה מוצר מדובר?</option>
+        </select>
+        <textarea name="message" rows="4" placeholder="פרטים נוספים (כמות, גודל, מועד...)"></textarea>
+        <button type="submit" class="btn btn-primary btn-block">שליחה בוואטסאפ</button>
+      </form>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- עמוד קטגוריה / עמוד מוצר (נבנה אוטומטית מהקטלוג) -->
+  <main id="viewPage" tabindex="-1" hidden></main>
+
+  <!-- פוטר -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo logo-light">
+          <span class="logo-mark">א</span>
+          <span class="logo-text">דפוס <strong>אהרון</strong></span>
+        </a>
+        <p class="footer-about">בית דפוס מקצועי לעסקים ולפרטיים: איכות, מחיר ושירות.</p>
+      </div>
+      <div>
+        <h4>מוצרים</h4>
+        <ul id="footerCats"></ul>
+      </div>
+      <div>
+        <h4>מידע</h4>
+        <ul>
+          <li><a href="#why">אודות</a></li>
+          <li><a href="#faq">שאלות נפוצות</a></li>
+          <li><a href="#reviews">המלצות</a></li>
+          <li><a href="#contact">צור קשר</a></li>
+          <li><a href="accessibility.html">הצהרת נגישות</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>יצירת קשר</h4>
+        <ul>
+          <li><a href="tel:0527650094">052-765-0094</a></li>
+          <li><a href="mailto:info@example.co.il">info@example.co.il</a></li>
+          <li>הרב כהנמן 136, בני ברק</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© <span id="year"></span> דפוס אהרון · כל הזכויות שמורות</div>
+    </div>
+  </footer>
+
+  <!-- כפתור וואטסאפ צף -->
+  <a href="https://wa.me/972527650094" class="wa-float" target="_blank" rel="noopener" aria-label="וואטסאפ">
+    <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.5.7 4.9 2 7L3 29l6.5-2.1c2 1.1 4.2 1.7 6.5 1.7 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.9 1.3 1.3-3.8-.3-.4c-1.2-1.8-1.9-4-1.9-6.2C4.9 9.6 9.9 4.7 16 4.7s11.1 5 11.1 11.1S22.1 26.2 16 26.2zm6.1-8.3c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>
+  </a>
+
+  <!-- סל קניות -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="סל קניות" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>סל הקניות שלי</h3>
+      <button class="close-btn" data-close aria-label="סגירה">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-row"><span>סכום ביניים</span><strong id="cartSubtotal">₪0</strong></div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">למעבר לתשלום</button>
+      <button class="btn-link" data-close>להמשך קניות</button>
+    </div>
+  </aside>
+
+  <!-- קופה -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <form class="modal-box" id="checkoutForm">
+      <div class="drawer-head">
+        <h3 id="checkoutTitle">פרטי הזמנה</h3>
+        <button type="button" class="close-btn" data-close aria-label="סגירה">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <input name="name" placeholder="שם מלא *" required>
+          <input name="phone" type="tel" placeholder="טלפון *" required pattern="0[0-9\-]{8,11}">
+        </div>
+        <input name="email" type="email" placeholder="אימייל (לקבלת חשבונית)">
+
+        <div class="delivery-opts">
+          <label class="opt"><input type="radio" name="delivery" value="pickup" checked>
+            <span><strong>איסוף עצמי</strong><small>הרב כהנמן 136, בני ברק · חינם</small></span></label>
+          <label class="opt"><input type="radio" name="delivery" value="ship">
+            <span><strong>משלוח עד הבית</strong><small id="shipLabel"></small></span></label>
+        </div>
+        <input name="address" id="addressInput" placeholder="כתובת למשלוח (רחוב, מספר, עיר) *" hidden>
+        <textarea name="notes" rows="3" placeholder="הערות להזמנה (טקסט לעיצוב, צבעים, האם יש קובץ מוכן...)"></textarea>
+
+        <div class="order-summary" id="orderSummary"></div>
+        <div class="currency-opts" id="currencyOpts" hidden>
+          <span>מטבע לתשלום:</span>
+          <label><input type="radio" name="currency" value="ils" checked> ₪ שקל</label>
+          <label><input type="radio" name="currency" value="usd"> $ דולר</label>
+        </div>
+        <p class="secure-note">🔒 התשלום מתבצע בדף מאובטח של חברת הסליקה. את קובצי ההדפסה תוכלו לשלוח לנו בוואטסאפ אחרי ההזמנה.</p>
+      </div>
+      <div class="modal-foot">
+        <button type="submit" class="btn btn-primary btn-block" id="payBtn">לתשלום מאובטח</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/pricing.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
